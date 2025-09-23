@@ -53,29 +53,6 @@ public class HomeWork2 {
         System.out.println(" ");
     }
 
-//    public static void arrEquals(int[] arr1, int[] arr2, int[] arr3) {
-//        int result2 = 0;
-//        int result3 = 0;
-//        for (int i = 0; i < arr1.length; i++) {
-//            arr1[i] = (int) (Math.random() * 10);
-//            System.out.print(arr1[i] + " ");
-//        }
-//        System.out.println(" ");
-//        for (int j = 0; j < arr2.length / 2; j++) {
-//            arr2[j] = arr1[j];
-//            result2 += arr2[j];
-//        }
-//        for (int k = 4; k < arr1.length; k++) {
-//            arr3[k] = arr1[k];
-//            result3 += arr3[k];
-//        }
-//        if (result2 > result3) {
-//            System.out.println("Первая половина больше второй");
-//        } else {
-//            System.out.println("Вторая половина больше первой");
-//        }
-//    }
-
     public static void arrEquals(int[] ret) {
         int firstHalf = 0;
         int secondHalf = 0;
