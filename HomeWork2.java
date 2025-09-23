@@ -5,7 +5,7 @@ import java.util.Arrays;
 public class HomeWork2 {
     public static void main(String[] args) {
         System.out.println("1.");
-        firstHW(args);
+        stringNumber(args);
         System.out.println("2. ");
         massSum(args);
         System.out.println("3. ");
@@ -15,13 +15,21 @@ public class HomeWork2 {
         System.out.println("5. ");
         arrEquals(args);
     }
-    public static void firstHW(String[] args){
-        for (int i = 0; i < 5; i++) {
-            String[] helloString = new String[5];
-            helloString[i] = "Hello";
-            System.out.println(helloString[i]);
+
+    public static void stringNumber(String[] args) {
+        int n = 5;
+        String word = "Hello";
+        for (int i = 0; i <= n; i++) {
+            System.out.println(word);
         }
     }
+//    public static void firstHW(String[] args){
+//        for (int i = 0; i < 5; i++) {
+//            String[] helloString = new String[5];
+//            helloString[i] = "Hello";
+//            System.out.println(helloString[i]);
+//        }
+//    }
 
     public static void massSum(String[] args) {
         int[] sum1 = {1, 5, 8, 4, 9, 10, 6, 7};
